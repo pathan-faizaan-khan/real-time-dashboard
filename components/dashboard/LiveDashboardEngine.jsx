@@ -255,7 +255,7 @@ export default function LiveDashboardEngine() {
         className="mt-auto px-8 py-5 border-t border-[var(--border)] bg-[var(--bg-surface)] text-center text-xs text-[var(--text-muted)]"
         role="contentinfo"
       >
-        Real-Time Data Streaming Dashboard — Sub-second WebSocket Stream
+        Real-Time Dashboard
       </footer>
     </div>
   );

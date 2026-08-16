@@ -50,7 +50,7 @@ function DataCardBase({ id, value, prevValue, timestamp, history = [], onSelect 
       onKeyDown={handleKeyDown}
       aria-label={`${id} price ${value.toFixed(2)}`}
       className="group flex flex-col gap-3 p-5 rounded-[var(--radius-md)] border border-[var(--border)] bg-[var(--bg-surface)] shadow-[var(--shadow-card)] cursor-pointer transition-all duration-200 hover:border-[var(--accent-blue)] hover:-translate-y-[2px] hover:shadow-[var(--shadow-card-hover)] focus:outline-none focus:ring-2 focus:ring-[var(--accent-blue)]"
-      style={{ animation: "fadeIn 0.3s ease forwards", padding: "1.5rem", marginTop:"2rem" }}
+      style={{ animation: "fadeIn 0.3s ease forwards", padding: "1.5rem", marginTop:"2rem", marginBottom : "1rem" }}
     >
       <div className="flex items-center justify-between">
         <h2 className="text-[0.7rem] font-bold text-[var(--text-muted)] uppercase tracking-[0.12em]">
@@ -81,17 +81,7 @@ function DataCardBase({ id, value, prevValue, timestamp, history = [], onSelect 
         </div>
       </div>
 
-      <div className="flex items-center justify-between border-t border-[var(--border-subtle)] pt-2.5">
-        <time
-          className="text-[0.65rem] text-[var(--text-muted)] font-mono tabular-nums"
-          dateTime={timestamp ? new Date(timestamp).toISOString() : ""}
-        >
-          {formattedTime}
-        </time>
-        <span className="text-[0.65rem] text-[var(--accent-blue)] font-semibold opacity-0 group-hover:opacity-100 transition-opacity">
-          Details →
-        </span>
-      </div>
+      
     </article>
   );
 }

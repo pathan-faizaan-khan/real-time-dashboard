@@ -25,7 +25,7 @@ export default function RootLayout({ children }) {
         <meta name="theme-color" content="#0d1117" />
         <meta name="color-scheme" content="dark" />
       </head>
-      <body className="min-h-screen">{children}</body>
+      <body className="min-h-screen overflow-y-auto overflow-x-hidden">{children}</body>
     </html>
   );
 }

@@ -19,14 +19,14 @@ function DashboardHeaderBase({ connectionStatus, entityCount, msgPerSec }) {
       style={{padding:"0.5rem"}}
     >
       <Link href="/" aria-label="Real Time Dashboard home">
-        <h1 className="text-lg font-bold text-[var(--text-primary)] tracking-tight cursor-pointer select-none">
+        <h1 className="max-sm:text-sm text-lg font-bold text-[var(--text-primary)] tracking-tight cursor-pointer select-none">
           Real Time <span className="text-[var(--accent-blue)]">Dashboard</span>
         </h1>
       </Link>
 
       <div className="flex items-center gap-8" role="group" aria-label="Dashboard status metrics">
         <div className="flex flex-col items-end gap-0.5" aria-label={`Tracking ${entityCount} connections`}>
-          <span className="text-[0.6rem] font-semibold text-[var(--text-muted)] uppercase tracking-widest">
+          <span className="max-sm:text-[0.5rem] text-[0.6rem] font-semibold text-[var(--text-muted)] uppercase tracking-widest">
             Connections
           </span>
           <span className="text-base font-bold text-[var(--text-primary)] tabular-nums">
@@ -35,7 +35,7 @@ function DashboardHeaderBase({ connectionStatus, entityCount, msgPerSec }) {
         </div>
 
         <div className="flex flex-col items-end gap-0.5" aria-label={`${msgPerSec} messages per second`}>
-          <span className="text-[0.6rem] font-semibold text-[var(--text-muted)] uppercase tracking-widest">
+          <span className="max-sm:text-[0.5rem] text-[0.6rem] font-semibold text-[var(--text-muted)] uppercase tracking-widest">
             Msg/sec
           </span>
           <span className="text-base font-bold text-[var(--text-primary)] tabular-nums">
@@ -54,7 +54,7 @@ function DashboardHeaderBase({ connectionStatus, entityCount, msgPerSec }) {
             style={{ backgroundColor: dotColor }}
             aria-hidden="true"
           />
-          <span className="text-sm font-semibold text-[var(--text-primary)]">
+          <span className="max-sm:text-[0.7rem] text-sm font-semibold text-[var(--text-primary)]">
             {statusLabel}
           </span>
         </div>
